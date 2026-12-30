@@ -1,24 +1,25 @@
 ---
 output: flynt-{{ .variant }}
 ---
-palette = 0={{ if eq .variant "dark" }}{{ .bg2 }}{{ else }}{{ .tx2 }}{{ end }}
+{{- $bright := "300" }}{{- if eq .variant "light" }}{{- $bright = "700" }}{{- end }}
+palette = 0={{ .bg2 }}
 palette = 1={{ .ember }}
-palette = 2={{ .fern }}
+palette = 2={{ .moss }}
 palette = 3={{ .amber }}
 palette = 4={{ .delft }}
 palette = 5={{ .plum }}
 palette = 6={{ .teal }}
-palette = 7={{ if eq .variant "dark" }}{{ .tx3 }}{{ else }}{{ .bg2 }}{{ end }}
-palette = 8={{ if eq .variant "dark" }}{{ .bg4 }}{{ else }}{{ .tx }}{{ end }}
-palette = 9={{ .ember }}
-palette = 10={{ .moss }}
-palette = 11={{ .amber }}
-palette = 12={{ .delft }}
-palette = 13={{ if eq .variant "dark" }}{{ index (index .shades "plum") "300" }}{{ else }}{{ index (index .shades "plum") "700" }}{{ end }}
-palette = 14={{ .teal }}
-palette = 15={{ if eq .variant "dark" }}{{ .tx }}{{ else }}{{ .bg }}{{ end }}
+palette = 7={{ .tx2 }}
+palette = 8={{ .bg5 }}
+palette = 9={{ index (index .shades "ember") $bright }}
+palette = 10={{ index (index .shades "moss") $bright }}
+palette = 11={{ index (index .shades "amber") $bright }}
+palette = 12={{ index (index .shades "delft") $bright }}
+palette = 13={{ index (index .shades "plum") $bright }}
+palette = 14={{ index (index .shades "teal") $bright }}
+palette = 15={{ .tx }}
 background = {{ .bg }}
-foreground = {{ .tx4 }}
+foreground = {{ .tx2 }}
 cursor-color = {{ .amber }}
 cursor-text = {{ .bg }}
 selection-background = {{ .bg4 }}
