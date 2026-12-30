@@ -2,6 +2,8 @@
 
 Warm tones. Zero visual noise. - [Flynt](https://flynt-theme.github.io/flynt) for [Ghostty](https://ghostty.org).
 
+![Flynt light and dark](assets/screenshot.png)
+
 ## Install
 
 ### 1. Copy theme files
